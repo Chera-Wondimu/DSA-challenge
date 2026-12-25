@@ -1,0 +1,9 @@
+t = int(input())
+for _ in range(t):
+    a, d, l, r, k = map(int, input().split())
+    for i in range(k):
+        if l <= a <= r:
+            a = r + 1
+        if i < k - 1:
+            a += d
+    print(a)
